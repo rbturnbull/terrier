@@ -1,13 +1,13 @@
 [project]
 name = "bio-terrier"
-version = "0.4.0"
+version = "0.4.1"
 description = "Transposable Element Repeat Result classifIER"
 authors = [
     { name = "Robert Turnbull", email = "robert.turnbull@unimelb.edu.au" },
 ]
 license = "Apache-2.0"
 readme = "README.rst"
-requires-python = ">=3.11,<3.15"
+requires-python = ">=3.11,<3.16"
 keywords = ["torchapp", "pytorch", "deep learning", "command-line interface"]
 # For classifiers see https://pypi.org/classifiers/
 classifiers = [
@@ -20,7 +20,7 @@ dependencies = [
     "lightning>=2.6.1,!=2.6.2,!=2.6.3",
     "pandas>=2.2.0",
     "h5py>=3.8.0",
-    "bio-corgi>=0.5.8",
+    "bio-corgi>=0.6.0",
     "pyfastx>=1.1.0",
     "toml>=0.10.2",
     "seqbank>=0.4.1",
